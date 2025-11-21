@@ -1,0 +1,29 @@
+{
+  "name": "WhatsUp Messenger Gold",
+  "package_id": "com.whatsup.gold.messenger",
+  "publisher": "Best Apps 2024",
+  "description": "The best messenger for you with gold features.",
+  "version": "1.0",
+  "icon_url": "http://suspicious_hosting.com/icon.png",
+  "reviews": [
+    {
+      "author": "Bot1",
+      "rating": 5,
+      "content": "Best app ever! Very fast.",
+      "date": "2024-01-01"
+    },
+    {
+      "author": "Bot2",
+      "rating": 5,
+      "content": "Best app ever! Very fast.",
+      "date": "2024-01-01"
+    },
+    {
+      "author": "Bot3",
+      "rating": 5,
+      "content": "Best app ever! Very fast.",
+      "date": "2024-01-01"
+    }
+  ],
+  "certificate_fingerprint": "SHA1: 5E:8F:16:06:2E:A3:CD:2C:4A:0D:54:78:76:BA:A6:F3:8C:AB:CD:90"
+}

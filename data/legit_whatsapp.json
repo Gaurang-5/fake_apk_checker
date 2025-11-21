@@ -1,0 +1,23 @@
+{
+    "name": "WhatsApp Messenger",
+    "package_id": "com.whatsapp",
+    "publisher": "WhatsApp LLC",
+    "description": "Simple. Personal. Real time.",
+    "version": "2.24.1.1",
+    "icon_url": "https://play-lh.googleusercontent.com/...",
+    "reviews": [
+        {
+            "author": "User1",
+            "rating": 5,
+            "content": "Great app, works well.",
+            "date": "2024-01-01"
+        },
+        {
+            "author": "User2",
+            "rating": 4,
+            "content": "Good but needs dark mode update.",
+            "date": "2024-01-02"
+        }
+    ],
+    "certificate_fingerprint": "SHA1: AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99:AA:BB:CC:DD"
+}

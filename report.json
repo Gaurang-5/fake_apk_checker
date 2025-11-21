@@ -1,0 +1,27 @@
+{
+  "classification": "Likely Fake",
+  "confidence_score": 100.0,
+  "key_evidence": [
+    {
+      "signal_type": "Review Fraud",
+      "description": "Suspicious repetition: 'best app ever! very fast....' appears in 3/3 reviews",
+      "confidence": 85.0
+    },
+    {
+      "signal_type": "Visual Anomaly",
+      "description": "Icon hosted on known suspicious domain",
+      "confidence": 80.0
+    },
+    {
+      "signal_type": "Insecure Certificate",
+      "description": "App signed with a debug certificate (not for production)",
+      "confidence": 100.0
+    }
+  ],
+  "risk_analysis": "Detected CRITICAL risk indicators. Strongest signal: Review Fraud.",
+  "recommended_actions": [
+    "Flag for manual review",
+    "Deep dive on publisher history",
+    "Initiate takedown request"
+  ]
+}

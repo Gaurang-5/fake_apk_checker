@@ -1,0 +1,29 @@
+{
+    "name": "Super Mega Fun Game",
+    "package_id": "com.example.game.test",
+    "publisher": "Mega Games",
+    "description": "Play this game and win money.",
+    "version": "0.1",
+    "icon_url": "http://suspicious_hosting.com/game.png",
+    "reviews": [
+        {
+            "author": "BotA",
+            "rating": 5,
+            "content": "Win money fast! Click here.",
+            "date": "2024-03-01"
+        },
+        {
+            "author": "BotB",
+            "rating": 5,
+            "content": "Win money fast! Click here.",
+            "date": "2024-03-01"
+        },
+        {
+            "author": "BotC",
+            "rating": 5,
+            "content": "Win money fast! Click here.",
+            "date": "2024-03-01"
+        }
+    ],
+    "certificate_fingerprint": "SHA1: 5E:8F:16:06:2E:A3:CD:2C:4A:0D:54:78:76:BA:A6:F3:8C:AB:CD:90"
+}

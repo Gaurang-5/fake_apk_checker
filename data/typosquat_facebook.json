@@ -1,0 +1,17 @@
+{
+    "name": "Facebook Lite Pro",
+    "package_id": "com.faceboook.katana",
+    "publisher": "Social Apps Inc.",
+    "description": "Faster version of Facebook for you.",
+    "version": "1.0",
+    "icon_url": "http://example.com/fb_icon.png",
+    "reviews": [
+        {
+            "author": "User123",
+            "rating": 5,
+            "content": "Good app",
+            "date": "2024-02-01"
+        }
+    ],
+    "certificate_fingerprint": "SHA1: 11:22:33:44:55:66:77:88:99:00:AA:BB:CC:DD:EE:FF:11:22:33:44"
+}
